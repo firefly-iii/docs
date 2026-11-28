@@ -1,5 +1,13 @@
 # Common data import issues and questions
 
+## The "state" returned from your server doesn't match the state that was sent?
+
+One of the probable causes could be:
+
+- The importer is opened at a different address than the callback. For example, you browse to `http://192.168.1.10:81` but the redirect URL in Firefly III is `http://localhost:81/callback`, or the other way round. Cookies are per host, so the callback arrives without the session. Fix: in Firefly III, under Profile → OAuth → OAuth Clients, make the client's redirect URL exactly `<the URL you type in your browser>/callback`, and always open the importer at that same URL.
+- A reverse proxy without trusted proxies. Behind a proxy Firefly III can generate a `http://` or other URL that differs from the one you're using. Set `TRUSTED_PROXIES=*` in the importer's `.env`.
+- HTTPS-only cookies over HTTP. If `SESSION_SECURE_COOKIE=true`, but you open the importer over plain `http://`, the browser never stores the cookie. Use HTTPS or unset it.
+
 ## Firefly III gives a page that says "Empty", and nothing else
 
 1. Make sure you **uncheck** the "Confidential" checkbox in your OAuth Client settings.
