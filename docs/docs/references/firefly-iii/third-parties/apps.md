@@ -104,6 +104,13 @@ Money is a mobile-friendly web app that runs next to your Firefly III server in 
 - [Credits](https://github.com/Muffy0906)
 - [Website and documentation](https://github.com/Muffy0906/firefly-money)
 
+### Ledgerly
+
+Ledgerly is an open-source, self-hosted web frontend for Firefly III with a redesigned dashboard, responsive desktop and mobile layouts, and light and dark themes. It supports multi-currency transactions, budgets, subscriptions, savings goals and reports. It connects to an existing Firefly III installation through its REST API and is available as a Docker image for AMD64 and ARM64.
+
+- [Credits](https://github.com/VCodeRuss)
+- [Website and documentation](https://github.com/VCodeRuss/ledgerly)
+
 ### FireFlow
  
 FireFlow is a native iPhone and Apple Watch app created by @antonkrall that connects to your Firefly III installation. You can add transactions with Siri, widgets or receipt scanning, including while offline, and they sync when you reconnect. Your data only goes to your own server.
