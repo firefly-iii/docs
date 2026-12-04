@@ -36,7 +36,7 @@ Firefly III is available [as a one-click template on Pethost](https://pethost.de
 
 ## Weeny Cloud
 
-[![Deploy on Weeny Cloud](https://weeny.cloud/deploy-on-weeny-cloud.svg)](https://weeny.cloud/deploy/firefly-iii)
+[Deploy on Weeny Cloud](https://weeny.cloud/deploy/firefly-iii)
 
 The template runs Firefly III with PostgreSQL, persistent uploads and an internal service for the daily cron job. Open the private HTTPS address to register the first account.
 
