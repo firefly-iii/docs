@@ -34,6 +34,12 @@ Firefly III is available [as a one-click template on Hostim](https://console.hos
 
 Firefly III is available [as a one-click template on Pethost](https://pethost.dev/templates/firefly-iii/). The template runs Firefly III with PostgreSQL, a volume for uploads and a subdomain with HTTPS, and calls the daily cron job for you.
 
+## Weeny Cloud
+
+[Deploy on Weeny Cloud](https://weeny.cloud/deploy/firefly-iii)
+
+The template runs Firefly III with PostgreSQL, persistent uploads and an internal service for the daily cron job. Open the private HTTPS address to register the first account.
+
 ## Simafri
 
 Firefly III can be installed on a [Simafri managed VPS](https://www.simafri.com/en/managed-vps/) by following [this guide](https://www.simafri.com/en/guides/self-host-firefly-iii/), which uses the official Docker images and sets up the daily cron job. Simafri applies the system and security updates, monitors the server and keeps encrypted nightly backups off the machine; you keep root access.
