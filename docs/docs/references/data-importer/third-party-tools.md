@@ -28,6 +28,10 @@ These are all developed by other users, feel free to contact them if you have su
 
 "[Splitwise Firefly Sync](https://github.com/adyanth/splitwise-firefly-sync)" syncs the expenses from Splitwise to Firefly III using their respective APIs.
 
+### Actual Budget
+
+"[actual-to-firefly](https://github.com/JacobYZ/actual-to-firefly)" by [@JacobYZ](https://github.com/JacobYZ) migrates an unencrypted Actual Budget SQLite database (`db.sqlite`) into Firefly III through the [Firefly III API](../firefly-iii/api/index.md), preserving accounts, categories, monthly budgets, transfers, and split transactions.
+
 ### FinTS
 
 "[Firefly III FinTS importer](https://github.com/bnw/firefly-iii-fints-importer)" allows you to import using FinTS, a bank-independent protocol for online banking, developed and used by German banks.
