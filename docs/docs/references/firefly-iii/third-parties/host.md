@@ -44,6 +44,10 @@ The template runs Firefly III with PostgreSQL, persistent uploads and an interna
 
 Firefly III can be installed on a [Simafri managed VPS](https://www.simafri.com/en/managed-vps/) by following [this guide](https://www.simafri.com/en/guides/self-host-firefly-iii/), which uses the official Docker images and sets up the daily cron job. Simafri applies the system and security updates, monitors the server and keeps encrypted nightly backups off the machine; you keep root access.
 
+## Selfhost.dev
+
+Firefly III is available [as a one-click template on Selfhost.dev](https://selfhost.dev/deploy/firefly-iii/?utm_source=firefly-iii&utm_medium=docs&utm_campaign=oss_partnerships). The template runs Firefly III with its own PostgreSQL, a cron job and HTTPS, and creates the owner account from your email and password before the web server starts.
+
 ## AMPPS
 
 Firefly III is featured in [AMPPS](https://www.ampps.com/). You can download AMPPS for Windows, Linux and Mac and Firefly III will be available as a package there.
