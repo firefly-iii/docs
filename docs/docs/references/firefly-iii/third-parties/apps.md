@@ -118,6 +118,14 @@ FireFlow is a native iPhone and Apple Watch app created by @antonkrall that conn
 - [Credits](https://antonkrall.github.io/fireflow-site/)
 - [App Store](https://apps.apple.com/app/id6806560719)
 
+### Lampyris
+
+Lampyris is a native Android app that connects to your Firefly III installation. It covers the dashboard, transactions (including splits, attachments and CSV export), accounts, budgets, piggy banks, subscriptions, recurring transactions and rules. Optional AI features (receipt scanning, entering a transaction as a sentence, rule suggestions and a read-only chat about your data) use your own Google AI Studio key. The app is available in English and Czech and has a demo mode, so you can try it without a server.
+
+- [Credits](https://github.com/vymak)
+- [Website](https://www.lampyris.app)
+- [GitHub](https://github.com/vymak/lampyris)
+
 ## Bots and tools
 
 ### fireflyiii-mcp
