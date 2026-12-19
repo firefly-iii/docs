@@ -72,6 +72,10 @@ These applications allow you to import data from Australian Bank "Up":
 - "[UpBankFFImporter](https://github.com/MajorArkwolf/UpBankFFImporter)" by [@MajorArkwolf](https://github.com/MajorArkwolf)
 - "[UP_Firefly_API_Connector](https://blog.dupreez.id.au/2021/01/automatically-update-firefly-iii-with-up-banking-transactions/)" by [@Mugl3](https://github.com/Mugl3)
 
+### Australian and New Zealand banks (Redbark)
+
+[Redbark](https://redbark.com/destinations/firefly-iii) serves accounts from 100+ Australian banks (through the Consumer Data Right), New Zealand banks (through Akahu) and US banks (through Plaid) over SimpleFIN, so the Data Importer's SimpleFIN flow can import them. It's a paid service with a 7-day free trial.
+
 ### Credit Agricole
 
 [This Python app](https://github.com/Royalphax/credit-agricole-importer) allows you to import transactions from Crédit Agricole
