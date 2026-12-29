@@ -24,6 +24,10 @@ These are all developed by other users, feel free to contact them if you have su
 
 [FF3-OFX](https://github.com/pelaxa/ff3-ofx) is a React application that can be used to import transactions using your financial institution's OFX (Money format) exports.
 
+### StatementDrop (PDF / OFX / QFX / QIF to CSV)
+
+[StatementDrop](https://statementdrop.com/) converts text-based bank statement PDFs, OFX, QFX, and QIF files into clean CSV locally in your browser (files are never uploaded) with balance verification before importing into Firefly III Data Importer (free preview without sign-in; daily free export quota with Google sign-in, plus paid tiers). For unlimited, no-login local conversion of OFX, QFX, QIF, and CSV with Firefly III CSV output, see the MIT-licensed [statementdrop-mcp](https://github.com/gloomysummer/statementdrop-mcp) CLI/MCP server.
+
 ### Splitwise
 
 "[Splitwise Firefly Sync](https://github.com/adyanth/splitwise-firefly-sync)" syncs the expenses from Splitwise to Firefly III using their respective APIs.
