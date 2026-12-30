@@ -36,12 +36,12 @@ These are all developed by other users, feel free to contact them if you have su
 ### Data import tools from other financial applications
 
 - "[actual-to-firefly](https://github.com/JacobYZ/actual-to-firefly)" by [@JacobYZ](https://github.com/JacobYZ) migrates an unencrypted Actual Budget SQLite database (`db.sqlite`) into Firefly III through the [Firefly III API](../firefly-iii/api/index.md), preserving accounts, categories, monthly budgets, transfers, and split transactions.
+- "[Firefly III PayPal importer](https://github.com/robvankeilegom/firefly-III-paypal-importer)" by [@robvankeilegom](https://github.com/robvankeilegom) to pull data from the PayPal API and push it to your Firefly III instance. -
+- If you're banking with Revolut, you can use the [Revolut importer](https://gitlab.com/ludo444/fireflyrevoluttransactions), which is built by GitLab user [@ludo444](https://gitlab.com/ludo444).
 - 💀 This experimental [Python script](https://gist.github.com/adyanth/20c004869baf33458e416d4396ca40a8) can convert GnuExports to Firefly III compatible JSON.
 - 💀 [Splitwise Firefly Sync](https://github.com/adyanth/splitwise-firefly-sync) syncs the expenses from Splitwise to Firefly III using their respective APIs.
 - 💀 [This Python app](https://github.com/Royalphax/credit-agricole-importer) allows you to import transactions from Crédit Agricole
 - 💀 [This service](https://github.com/financelurker/crypto-trades-firefly-iii) by [@financelurker](https://github.com/financelurker) lets you import activities from your crypto exchange accounts (like "Binance/binance.com") to your FireFly III account.
-- "[Firefly III PayPal importer](https://github.com/robvankeilegom/firefly-III-paypal-importer)" by [@robvankeilegom](https://github.com/robvankeilegom) to pull data from the PayPal API and push it to your Firefly III instance. -
-- If you're banking with Revolut, you can use the [Revolut importer](https://gitlab.com/ludo444/fireflyrevoluttransactions), which is built by GitLab user [@ludo444](https://gitlab.com/ludo444).
 
 :::info
 Want your app on this list? Open an [issue on GitHub](https://github.com/firefly-iii/firefly-iii/issues/)!
