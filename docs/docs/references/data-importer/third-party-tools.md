@@ -28,6 +28,10 @@ These are all developed by other users, feel free to contact them if you have su
 
 [StatementDrop](https://statementdrop.com/) converts text-based bank statement PDFs, OFX, QFX, and QIF files into clean CSV locally in your browser (files are never uploaded) with balance verification before importing into Firefly III Data Importer (free preview without sign-in; daily free export quota with Google sign-in, plus paid tiers). For unlimited, no-login local conversion of OFX, QFX, QIF, and CSV with Firefly III CSV output, see the MIT-licensed [statementdrop-mcp](https://github.com/gloomysummer/statementdrop-mcp) CLI/MCP server.
 
+### QuorumProof Spreadsheet Compare
+
+[QuorumProof Spreadsheet Compare](https://quorumproof.com/tools/spreadsheet-compare/) compares two CSV or Excel ledger exports by key locally in your browser (files are not uploaded) to spot missing rows, duplicate IDs, and changed amounts before importing into Firefly III Data Importer.
+
 ### Splitwise
 
 "[Splitwise Firefly Sync](https://github.com/adyanth/splitwise-firefly-sync)" syncs the expenses from Splitwise to Firefly III using their respective APIs.
