@@ -126,6 +126,14 @@ Lampyris is a native Android app that connects to your Firefly III installation.
 - [Website](https://www.lampyris.app)
 - [GitHub](https://github.com/vymak/lampyris)
 
+### Amberfly
+
+Amberfly is an unofficial, offline-first Android app created by @landxcape that connects to your Firefly III installation.
+
+- [Credits](https://github.com/landxcape)
+- [Website and documentation](https://github.com/landxcape/amberfly)
+- [GitHub Releases](https://github.com/landxcape/amberfly/releases/latest)
+
 ## Bots and tools
 
 ### fireflyiii-mcp
